@@ -18,4 +18,4 @@ I'm a Master of IT student at the University of Western Australia (UWA), based i
 
 #### Contact
 - Email: simonliu66666@gmail.com
-- LinkedIn: (add your profile link here)
+- LinkedIn: https://www.linkedin.com/in/liu-simon-links/
